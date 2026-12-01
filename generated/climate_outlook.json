@@ -1,16 +1,52 @@
 {
-  "headline": "Die globale hydrologische Destabilisierung intensiviert sich durch ein 'Super El Niño'-Ereignis, das Extremwetterereignisse weltweit synchronisiert und systemische Risiken für Infrastruktur und Wasserversorgung verschärft.",
-  "executive_summary": "Die aktuelle Lage zeigt eine Zunahme von Extremwettern, die durch die Kombination aus anthropogenem Klimawandel und einem starken El Niño-Phänomen getrieben werden. Während Los Angeles und Regionen in Peru und Ecuador mit lebensbedrohlichen Fluten konfrontiert sind, leiden pazifische Inseln unter extremer Dürre. Indien verzeichnete an 92 Prozent der Tage des Jahres 2026 extreme Wetterereignisse. Diese hydrologische Volatilität belastet zunehmend die Wasserinfrastruktur und gefährdet die Ernährungssicherheit. Gleichzeitig deuten Berichte auf eine kritische Finanzierungslücke bei Klimaschäden und eine steigende psychische Belastung durch die Klimakrise hin. Die Kopplung von kurzfristigen Wetterphänomenen und langfristigen Trends erschwert die Resilienzplanung für kritische Infrastrukturen.",
+  "headline": "Der 'Super El Niño' treibt weltweit hydrologische Extreme voran und destabilisiert lokal die Wasser- und Ernährungssicherheit.",
+  "executive_summary": "Die globale Klimakrise manifestiert sich aktuell durch eine hohe Frequenz an Wetteranomalien, die durch einen ausgeprägten 'Super El Niño' verschärft werden. Während der Nordatlantik-Raum eine ungewöhnlich ruhige Hurrikansaison verzeichnete, leiden Regionen wie der Pazifikraum unter extremer Dürre, während andere Gebiete, darunter Teile der USA, mit lebensbedrohlichen Flutereignissen kämpfen. Die Daten belegen eine Zunahme von klimabedingten Belastungen für die Infrastruktur, Landwirtschaft und psychische Gesundheit. Besonders kritisch ist die Lage bei der Wasserversorgung in Regionen, die bereits durch Dürre vorbelastet sind. Die COP31-Ergebnisse werden als unzureichend wahrgenommen, um den systemischen Druck auf vulnerable Gesellschaften zu mildern, wobei die Kopplung von Extremwetter an soziale Instabilität und Sicherheitsrisiken deutlich zunimmt.",
   "situation": [
     {
-      "title": "Super El Niño als Treiber extremer Wetter-Dichotomien",
-      "assessment": "El Niño fungiert als globaler Verstärker für Extremniederschläge und Dürren.",
+      "title": "Super El Niño Auswirkungen",
+      "assessment": "El Niño fungiert als globaler Taktgeber für hydrologische Extreme.",
       "evidence_level": "Feed-Hinweis",
-      "why_it_matters": "Die Synchronisation von Flut- und Dürreereignissen überlastet globale Katastrophenschutzsysteme.",
+      "why_it_matters": "Bestimmt die Wahrscheinlichkeit für Dürren und Flutereignisse in spezifischen Regionen.",
       "source_evidence": [
+        {
+          "source_id": 17,
+          "quote": "Several cities in Peru and Ecuador were hit by major flooding on Friday following hours of heavy rains"
+        },
         {
           "source_id": 22,
           "quote": "El Niño-fuelled drought grips Pacific islands"
+        }
+      ],
+      "source_ids": [
+        17,
+        22
+      ]
+    },
+    {
+      "title": "Lebensbedrohliche Fluten in den USA",
+      "assessment": "Intensive Wetterereignisse treffen bereits belastete Infrastruktur.",
+      "evidence_level": "Feed-Hinweis",
+      "why_it_matters": "Unmittelbare Gefahr für Leben und öffentliche Sicherheit in Kalifornien.",
+      "source_evidence": [],
+      "source_ids": []
+    },
+    {
+      "title": "Extremwetter-Frequenz in Indien",
+      "assessment": "Statistische Häufung von Wetteranomalien erreicht Rekordwerte.",
+      "evidence_level": "Feed-Hinweis",
+      "why_it_matters": "Massive Auswirkungen auf Agrarfläche und Mortalität.",
+      "source_evidence": [],
+      "source_ids": []
+    },
+    {
+      "title": "Dürrekrise in pazifischen Inselstaaten",
+      "assessment": "Akuter Wassermangel gefährdet medizinische Grundversorgung.",
+      "evidence_level": "Feed-Hinweis",
+      "why_it_matters": "Systemische Schwäche der Gesundheitsinfrastruktur durch klimatische Bedingungen.",
+      "source_evidence": [
+        {
+          "source_id": 22,
+          "quote": "Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands"
         }
       ],
       "source_ids": [
@@ -18,99 +54,223 @@
       ]
     },
     {
-      "title": "Lebensbedrohliche Flutereignisse in Kalifornien",
-      "assessment": "Ein 'potenter Sturm' sorgt in Southern California für die Gefahr 'lebensbedrohlicher' Überflutungen.",
-      "evidence_level": "Feed-Hinweis",
-      "why_it_matters": "Hohes Risiko für Infrastrukturschäden und Gefährdung der urbanen Bevölkerung.",
-      "source_evidence": [],
-      "source_ids": []
-    },
-    {
-      "title": "Finanzierungskrise bei Klimaschäden",
-      "assessment": "Die Lücke zwischen realen Kosten und Versicherungs- oder staatlichen Hilfen wächst.",
+      "title": "Zusammenhang zwischen Hitze, Waldbrand und Gesundheit",
+      "assessment": "Kombinationseffekte verschlechtern die Prognose für Patienten mit Nierenerkrankungen.",
       "evidence_level": "Einordnung",
-      "why_it_matters": "Ohne funktionierende Loss-and-Damage-Mechanismen droht soziale Instabilität in betroffenen Regionen.",
-      "source_evidence": [],
-      "source_ids": []
-    },
-    {
-      "title": "Indien als Hotspot für Klimaextreme",
-      "assessment": "Extreme Wetterereignisse sind in Indien nahezu tägliche Realität geworden.",
-      "evidence_level": "Feed-Hinweis",
-      "why_it_matters": "Massive Auswirkungen auf Landwirtschaft und menschliches Leben in hochdichten Regionen.",
-      "source_evidence": [],
-      "source_ids": []
+      "why_it_matters": "Zunahme spezifischer gesundheitlicher Folgeschäden durch Klimawandel.",
+      "source_evidence": [
+        {
+          "source_id": 37,
+          "quote": "Wildfire smoke, very hot days a deadly combination for kidney failure patients"
+        }
+      ],
+      "source_ids": [
+        37
+      ]
     }
   ],
   "system_links": [
     {
-      "title": "El Niño → Niederschlagsvolatilität → Wasserinfrastruktur-Stress",
-      "chain": "El Niño → Extremwetter-Häufung → Überlastung der Entwässerungssysteme",
+      "title": "Klimawandel-induzierte Sicherheitsinstabilität",
+      "chain": "Klimakrise → Ressourcenknappheit (Wasser) → Politische Instabilität",
       "status": "Plausibler Mechanismus",
-      "caveat": "Das Ausmaß der lokalen Anpassungsfähigkeit bleibt regional sehr unterschiedlich.",
+      "caveat": "Kausalität in lokalen politischen Kontexten schwer isolierbar.",
       "source_evidence": [],
       "source_ids": []
     },
     {
-      "title": "Klimawandel → Gletscherschmelze → Wasserknappheit",
-      "chain": "Erwärmung → Rückgang der Wasserpuffer → Langfristige Wassersicherheit gefährdet",
+      "title": "Gletscherverlust und Energiesicherheit",
+      "chain": "Temperaturanstieg → Gletscherabfluss → Gefährdung der Wasser- und Energieinfrastruktur",
       "status": "Feed-Hinweis",
-      "caveat": "Abhängigkeit von weiteren lokalen Faktoren (Bevölkerungswachstum, Wasser-Management).",
+      "caveat": "Langfristige sozioökonomische Folgen noch nicht quantifiziert.",
       "source_evidence": [],
       "source_ids": []
     }
   ],
   "what_changed": [
     {
-      "change": "Intensivierung der Flutwarnungen in Kalifornien und Berichte über 'Super El Niño'.",
+      "change": "Anstieg der 'Super El Niño' Intensität",
       "importance": "hoch",
+      "source_evidence": [],
+      "source_ids": []
+    },
+    {
+      "change": "Abschluss der Hurrikansaison mit ungewöhnlich niedriger Aktivität im Atlantik",
+      "importance": "mittel",
       "source_evidence": [],
       "source_ids": []
     }
   ],
   "watchlist": [
     {
-      "topic": "Super El Niño Entwicklung",
-      "reason": "Dominanter Treiber für die globale Wetter-Anomalien.",
-      "unknown": "Dauer der Intensitätsspitze."
+      "topic": "Wasserinfrastruktur-Belastbarkeit",
+      "reason": "Zunahme von Dürre/Flut-Zyklen.",
+      "unknown": "Wie resilient sind lokale Kapazitäten bei dauerhafter Überlastung?"
     },
     {
-      "topic": "Soziale und psychische Folgen",
-      "reason": "Erste Hinweise auf 'Climate Anxiety' bei Jugendlichen.",
-      "unknown": "Langzeitfolgen auf Bildungssysteme und psychische Gesundheit."
+      "topic": "Ernährungssicherheit in den Tropen",
+      "reason": "Dürregefährdung von Agrarflächen.",
+      "unknown": "Wie hoch ist das Risiko für regionale Hungerkrisen?"
     }
   ],
   "limits": [
-    "Keine Überprüfung der methodischen Qualität der zitierten Berichte.",
-    "Keine Prüfung der wirtschaftlichen Schätzungen zu Klimaschäden.",
-    "Keine Bewertung der Wirksamkeit der erwähnten Versicherungs- und Hilfssysteme."
+    "Keine Überprüfung von Originaldaten; Auswertung stützt sich rein auf Feed-Titel und Kurzbeschreibungen.",
+    "Die zeitliche Nähe von Ereignissen impliziert keine direkte Kausalität ohne tiefergehende meteorologische Analyse."
   ],
   "knowledge_update": {
-    "current_assessment": "Globale hydrologische Lage durch 'Super El Niño' verschärft, führt zu massiven, ungleich verteilten Extremwettern.",
+    "current_assessment": "Der 'Super El Niño' erzwingt eine globale Umverteilung hydrologischer Risiken, die besonders die Wasser- und Ernährungssicherheit in den Tropen und pazifischen Regionen destabilisiert.",
     "established_findings": [
-      "El Niño korreliert mit verstärkter Volatilität bei Dürren und Fluten weltweit (Feed-Hinweise).",
-      "Indien ist in 2026 von einer extrem hohen Frequenz von Wetteranomalien betroffen (Feed-Hinweis)."
+      "El Niño korreliert 2026 mit einer globalen Volatilität bei Dürren und Fluten (Feed-Hinweise).",
+      "Die Frequenz von Extremwetterereignissen in Indien erreicht kritische Niveaus (Feed-Hinweis)."
     ],
     "open_questions": [
-      "Wie korreliert der 'Super El Niño' mit den Kapazitäten lokaler Wasserinfrastruktur in den betroffenen Regionen?",
-      "Reichen existierende Versicherungsmodelle für die gestiegene Frequenz der Schadensereignisse aus?"
+      "Wie korreliert der 'Super El Niño' mit den Kapazitäten lokaler Wasserinfrastruktur bei anhaltender Extremwetterbelastung?",
+      "Inwieweit sind aktuelle Versicherungsmodelle für die gestiegene Frequenz und Schwere der klimabedingten Schadensereignisse in 2026 noch adäquat?"
     ],
     "previous_changes": [
-      "2026-12-01: Integration von Berichten über 'Super El Niño' und daraus resultierende Fluten in den USA und Südamerika.",
+      "2026-12-01: Integration von Berichten über die Intensivierung zum 'Super El Niño'.",
       "2026-12-01: Einbeziehung der statistischen Daten zur Wetter-Extremhäufigkeit in Indien."
     ]
   },
-  "generated_at": "2026-12-01T06:48:56+00:00",
+  "generated_at": "2026-12-01T11:03:14+00:00",
   "model": "gemini-3.1-flash-lite",
   "source_item_count": 140,
   "sources": [
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
       "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "INTERVIEW: Nepal Seeks Japan&#39;s Help in Building Flood Evacuation Towers - Nippon.com",
+      "description": "&quot;Japan is a pioneer in disaster risk reduction and management,&quot; he added. ... Bidur in central Nepal, which suffered extensive damage from a mudslide on&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/en/articles/-/58250&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3sH-cqzMkI9CPQycIi1W7l",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right",
+      "description": "Australian climate change minister Chris Bowen in suit with glum expression sits at desk featuring Cop31. How did Cop31 go so wrong? Fossil fuels and&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0KxowsD-fiY0N4Ggc-Nr7C",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Unusual winter storm to hit Israel, bringing heavy rain, flooding , snow | The Jerusalem Post",
+      "description": "Flooding concerns will persist, particularly along the central and ... Climate Change at Ben-Gurion University of the Negev. The Jerusalem&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/environment-and-climate-change/article-916691&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw18OF6Z7UUpkXNAPujNQdQk",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Sanford cancels annual Christmas parade as flooding concerns continue - WKMG",
+      "description": "Sanford cancels annual Christmas parade as flooding concerns continue ... Polk sheriff calls Thanksgiving Airbnb shooting a &#39;recipe for disaster &#39; after&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.clickorlando.com/news/local/2026/11/30/sanford-cancels-annual-christmas-parade-as-flooding-concerns-continue/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0F01tJCaNj8UMb5nyioiN2",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Record-breaking demand for gold is fueling a boom in illegal and informal mines in ... - Facebook",
+      "description": "The video presents low-resolution aerial footage of a large-scale mining disaster . ... landslide . The visuals are framed with a distressed black&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/nytimes/videos/record-breaking-demand-for-gold-is-fueling-a-boom-in-illegal-and-informal-mines/2245199716874866/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3Tzzq2CiXhGPYVISspTRj_",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews | FMT",
+      "description": "... climate change . The NWS warned of the possibility of “life-threatening flooding ” along with likely power outages, downed trees and inundated roadways.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.freemalaysiatoday.com/category/world/2026/12/01/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0Md4MukkRLr4do0TycYao5",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Ten seconds that saved more than 950 lives in Nepal | IFRC - ReliefWeb",
+      "description": "News and Press Release in English on Nepal about Disaster Management, Flash Flood , Flood and more; published on 1 Dec 2026 by IFRC.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://reliefweb.int/report/nepal/ten-seconds-saved-more-950-lives-nepal-ifrc&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2IqAwcdC6yaJen02HpPMsL",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Get ready for winter weather at Dec. 5 preparedness fair | City of Berkeley",
+      "description": "... flooding .The event&#39;s hands-on activities and demonstrations include learning how to ... Disaster Preparedness Streets, Sidewalks, Sewers, and&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://berkeleyca.gov/community-recreation/news/get-ready-winter-weather-dec-5-preparedness-fair&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1EBDeaHWbM0JbwXZgcpR6j",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "City Prepares for Multiple Days of Rain, Residents Encouraged to Plan for Storms Now",
+      "description": "Sign up through Alert San Diego to be notified of an emergency or disaster in your area. San Diego residents can help reduce the risk of flooding near&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.insidesandiego.org/city-prepares-multiple-days-rain-residents-encouraged-plan-storms-now&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1mKv2CxyUby6737kjPGUmD",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "How Migrant Volunteers in Northern Thailand are Showing Up for Their Communities",
+      "description": "When Typhoon Yagi struck Thailand in late 2024, the flooding that followed affected 200,000 households across northern provinces, with Chiang Rai&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://storyteller.iom.int/stories/how-migrant-volunteers-northern-thailand-are-showing-their-communities&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3khN2WdBuLFrhO3tcEewMb",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Landslide kills 4 in eastern Philippines - Xinhua",
+      "description": "... Disaster Risk Reduction and Management Office (PDRRMO). ... Heavy rain from the shear line caused the landslide and other flooding and mudslides.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261201/df9909206088414d95767a95a5bb7f61/c.html&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0U_2SuLaB8JmBoKO7NNoVR",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "An Earthquake Rattled Nerves in L.A. Now Comes a &#39;Life-Threatening&#39; Storm.",
+      "description": "... flooding or both?” Many Angelenos in recent days have found themselves asking similar questions. Is the pileup of disaster more than a coincidence?",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw36mh1JWflhBOhdovnfHAB1",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Viet Nam Central Flood 2025 - DREF Final Report (MDRVN026) - ReliefWeb",
+      "description": "From late October to November 2025, prolonged heavy rainfall, tropical depressions and low-pressure systems triggered further flooding and landslides&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://reliefweb.int/report/viet-nam/viet-nam-central-flood-2025-dref-final-report-mdrvn026&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw12qeg8mZyGqJzRMxRSMNfc",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Aichach will obere Vorstadt vor Hochwasser schützen: Das ist geplant und so viel kostet es",
+      "description": "... Hochwasser schützen soll. - Foto: Berndt Herrmann. Es ist ein seit Jahrzehnten verfolgtes Projekt, das durch den Klimawandel und die immer öfter&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.donaukurier.de/lokales/landkreis-aichach-friedberg/aichach-will-obere-vorstadt-vor-hochwasser-schuetzen-das-ist-geplant-und-so-viel-kostet-es-22533758&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3w1NIBIUPNHKm0x3JBQxoF",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "Miriam Hanika: Konzert im Theater 1 über Zuversicht und Klima | Kölner Stadt-Anzeiger",
+      "description": "Alles zum Thema Hochwasser , Überschwemmung und Flut &middot; Paten für ... Klimawandel zu bremsen“, so Hanika. Die meisten Lieder waren aber nicht&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ksta.de/region/euskirchen-eifel/bad-muenstereifel/miriam-hanika-konzert-im-theater-1-ueber-zuversicht-und-klima-1428858&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2_dNkHFURgywRf1jK5hlXx",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
+      "title": "More than 1700 Volusia County properties damaged by flooding - Spectrum News 13",
+      "description": "Climate Change . Traffic ... Volusia County has been added to the presidential disaster declaration tied to the recent severe storms and flooding .",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://mynews13.com/fl/orlando/news/2026/11/30/more-than-1700-volusia-county-properties-damaged-by-flooding&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1aBW7stmIfJFEbuxh2TzLM",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
+      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
       "title": "Los Angeles faces &#39;life-threatening&#39; flooding - RTE",
       "description": "&quot;It is unusual to rare to have a rain event in Southern California where there is genuinely high flash flood ... climate change and this year&#39;s powerful&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/2026/1201/1601236-storm-warning-la/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0SiwMDF7HuRBkQwPgJNkGR",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -118,151 +278,23 @@
       "title": "El Nino Watch: the impacts around the world this week | AFP.com",
       "description": "Several cities in Peru and Ecuador were hit by major flooding on Friday following hours of heavy rains, leaving people wading through chest-deep&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.com/en/el-nino-watch-impacts-around-world-week-0&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0XEpu3TZGHElF19qoHkNSq",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
       "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews | RNZ",
-      "description": "... climate change . The US weather agency warned of the possibility of &quot;life-threatening flooding &quot;, especially on roads as well as in low-lying areas.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/world/2924765/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1SvTUgvR48D0Aa1w5WkiDb",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "title": "When Every Minute Matters | United Nations Development Programme",
+      "description": "The flooding in May of 2014 resulted in the highest water levels ever ... As climate change brings more intense rainfall and shifts in&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.undp.org/nature/stories/when-every-minute-matters&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0s_WZKlIcOXt80EFQPWsjW",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
       "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Intensity of extreme and deadly flooding events spur new Appalachian coalition - WCHS",
-      "description": "There are often flooding events that happen in more rural parts of Appalachia where local areas may not be approved for federal disaster relief. &quot;When&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://wchstv.com/news/local/intensity-of-extreme-and-deadly-flooding-events-spurs-new-appalachian-coalition&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1vSs9pP8DWMFpeOQ9jVc0Y",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews - RTL Today",
-      "description": "... climate change . The NWS warned of the possibility of &quot;life-threatening flooding &quot; along with likely power outages, downed trees and inundated roadways.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://today.rtl.lu/news/world/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews-335775063&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2SlBxUu7FfZxUSfkssnkLw",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "SoCal winter storm: Emergency resources and where to get help - ABC7",
-      "description": "... flooding . In 39 minutes &middot; ICE agents drags man from Lamont, California ... FLASH FLOODING &middot; FLOODING &middot; TORNADO &middot; EVACUATION &middot; MUDSLIDE &middot; WINTER STORM&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://abc7.com/story/2026-socal-winter-storm-flash-flooding-emergency-resources-impacted-residents/20104663/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1X7AdAEVkJxvQ3Za_VDTYt",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "How to prepare and stay safe in heavy rain, high winds and flooding | cbs8.com",
-      "description": "... flooding . Sandbag locations. San Diego County Office of Emergency ... Family Disaster Plan: Create and/or review your own family disaster &nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbs8.com/article/weather/how-to-prepare-stay-safe-heavy-rain-high-winds-flooding-san-diego/509-76afe9a4-9a5f-4cb7-b83d-05f2728f7f79&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0xZDHPYVpjSqGmj0N73gZ4",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Spanberger Waited Until Friday to Declare Emergency After Historic Thanksgiving Flooding",
-      "description": "... disaster .” The code does not require a request from localities. Local emergency declarations are covered separately under §44-146.21. State&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DvMtTqKEsxYM&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw00x03190kTEajlPEB84JoN",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive ...",
-      "description": "... flooding fueled by El Niño and hot ocean temperatures hits the coast on Nov. ... Climate Change Service. It puts this month on track to be the&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1cbjC8le_k1dGnmhD0NZkQ",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "NDP MPP Jennie Stevens calls on Government to improve Disaster Recovery Assistance for ...",
-      "description": "... Disaster Recovery Assistance for Ontarians (DRAO) ... flooding ,&quot; said MPP Stevens. &quot;Minister Flack has failed to provide a&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ontariondp.ca/news/ndp-mpp-jennie-stevens-calls-government-improve-disaster-recovery-assistance-ontarians-drao&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2nW0F9hnWdi25iWzLIRFUH",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "How regionalism can be revived in South Asia in an era of global fragmentation",
-      "description": "... climate change to economic distress and geopolitical turbulence – and harness shared opportunities. ... flooding /drought management, joint&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chathamhouse.org/2026/11/how-regionalism-can-be-revived-south-asia-era-global-fragmentation/02-case-strengthening&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3PgBikEgFgFGtYiTyFcvGO",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Straubing macht sich fit für Hitzesommer und Starkregen -Fluten - Idowa",
-      "description": "Fußgängerzone und Eingang zur Innenstadt: der Steiner-Thor-Platz aus Richtung Bahnhofstraße. Klimawandel . Straubings Pläne für eine Hitzeinsel in der&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.idowa.de/regionen/straubing-bogen/straubing/straubing-macht-sich-fit-fuer-hitzesommer-und-starkregen-fluten-art-428765&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw0SqiVxIz8ujZemLiLIg9Vw",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Los Angeles faces &#39;life-threatening&#39; flooding as &#39;very serious&#39; storm brews - Le Monde",
-      "description": "Climate change Climate change Climate change . Los Angeles faces &#39;life-threatening&#39; flooding as &#39;very serious&#39; storm brews. From late Monday through&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lemonde.fr/en/environment/article/2026/11/30/los-angeles-faces-life-threatening-flooding-as-very-serious-storm-brews_6792172_114.html&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2ajjO3HtZz0oYHfedb6ReE",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "City of Palm Bay Shares Disaster Recovery Resources for Businesses Impacted by Historic ...",
-      "description": "Low-interest SBA disaster loans are available to eligible businesses in Brevard County affected by the recent storms and flooding . Business Physical&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.palmbayfl.gov/Home/Components/News/News/13834/17&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2dGCg5FSM1sVVUEKdcBXa3",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "&quot;Everyone should see it&quot; - Emergency climate change video shared at Salford church",
-      "description": "Following the screening, viewers shared their thoughts on the potential consequences of climate change , including the increasing risk of flooding , and&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.salfordnow.co.uk/2026/11/30/everyone-should-see-it-emergency-climate-change-video-shared-at-salford-church/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2j2521hVVw8FhTaTET8_Lc",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Resilient by Nature | The Nature Conservancy",
-      "description": "Unfortunately, as the impacts of climate change —like flooding , storms and extreme heat—intensify, many communities feel they must choose between a&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nature.org/en-us/about-us/where-we-work/priority-landscapes/priority-landscape-stories/resilient-communities-nature/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1CoUaz-6eZUFeR81j553Pq",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews - France 24",
-      "description": "... climate change . The US weather agency warned of the possibility of &quot;life-threatening flooding ,&quot; especially on roads as well as in low-lying areas.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1iKrtWib1atzSutX-47ffY",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "The climate crisis raises risks to worker health and safety - CUPE",
-      "description": "Climate change is increasing the frequency and severity of extreme ... Utility and transportation workers exposed to sudden flooding and increased&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://cupe.ca/counterpoint/climate-crisis-raises-risks-worker-health-and-safety&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2QeoIHa9EHsDA9yNHkdZ8A",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "How the Bay Area is Faring King Tides and Flooding - KQED",
-      "description": "All of the high tides and flooding you&#39;re discussing are also exacerbated by the fact that our sea levels are higher, owing to climate change -induced&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.kqed.org/forum/2010101916219/how-the-bay-area-is-faring-thanksgiving-king-tides-and-flooding&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw1YChf7lT94BE6EQvU9eh4F",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
-      "feed": "1.1 Extremwetter & Überschwemmungen (DE/EN)",
-      "title": "Nantucket faces rising seas, erosion and a fight over its future - The Boston Globe",
-      "description": "Climate change is coming for Nantucket. The island&#39;s beloved downtown ... flooding . “I haven&#39;t bought a canoe yet,” quipped Dunadel Daryoush&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bostonglobe.com/2026/11/30/science/nantucket-climate-change-sea-level-rise-erosion/&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw2tQ0-etSCl1AocWOl8-ZA7",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "title": "NYC DEP Appoints Sanjay Seth as its First Chief Resilience Officer | City of New York",
+      "description": "“Sanjay brings a tremendous depth of experience in climate policy, resilience, and environmental justice. Climate change is one of the greatest&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nyc.gov/site/dep/news/26-031/nyc-dep-appoints-sanjay-seth-its-first-chief-resilience-officer&ct=ga&cd=CAIyGzQxYTJjZWRiNDY2ZTNkMDY6ZGU6ZGU6REU6TA&usg=AOvVaw3c6q7D_iWXGvAdyB3XyGOn",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -270,7 +302,7 @@
       "title": "UN report shows historic low in progress on human development",
       "description": "... climate change , biodiversity loss and pollution. The index looks at exposure to extreme heat and humidity, drought stress, extreme precipitation&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wam.ae/en/article/17jx380-report-shows-historic-low-progress-human&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw1fjk1yQE0ZeHLBqSpSCvmQ",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -278,7 +310,7 @@
       "title": "UN report shows historic low in progress on human development - Reuters",
       "description": "... climate change , biodiversity loss and pollution. The index looks at exposure ​to extreme heat and humidity, drought stress, extreme precipitation&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw24BkHnHrSBT41D1OZRx5Fm",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -286,7 +318,7 @@
       "title": "Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands",
       "description": "Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands ... climate change action at Pacific leaders&#39; summit.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/01/el-nino-drought-grips-pacific-fiji-tonga-solomon-islands-extreme-weather&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw1s0vIDUs2m3lvF2pCWupCL",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -294,7 +326,7 @@
       "title": "Pope Leo prays for victims of conflicts and calls for reconciliation and peace",
       "description": "With thanks to Vatican News and Isabella H. de Carvalho, where this article originally appeared. Tags. AngelusClimate Climate Changedrought el ninoPeace&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://catholicoutlook.org/pope-leo-prays-for-victims-of-conflicts-and-calls-for-reconciliation-and-peace/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw04okXeljXZ67-GOmytMfws",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -302,7 +334,7 @@
       "title": "Where Russia Stood at the COP31 Climate Talks - The Moscow Times",
       "description": "The European Union and several countries vulnerable to climate change rejected the revised text, which climate experts said would have weakened the&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.themoscowtimes.com/2026/11/30/where-russia-stood-at-the-cop31-climate-talks-a812413&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw286nQmgBPi_odTAnY4_d0M",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -310,7 +342,7 @@
       "title": "Drought Contributes to Smaller Chesapeake Bay Dead Zone",
       "description": "Drought Contributes to Smaller Chesapeake Bay Dead Zone ... Rising temperatures due to climate change makes the problem worse because warm water holds&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbf.org/news/drought-contributes-to-smaller-chesapeake-bay-dead-zone/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw0i_lCBnvqsQXdcPng8Q1um",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -318,7 +350,7 @@
       "title": "Swimming spots still marked safe days after dangerous sewage spills - The Times",
       "description": "Tennant said: “With climate change bringing more flooding and drought , and the public expecting cleaner rivers and seas, the agency&#39;s work matters&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thetimes.com/uk/environment/article/swimming-bathing-spots-safe-sewage-spills-kx2rzbkg8&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw1t7JAApKKDoGtPq4Sb5ule",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -326,7 +358,7 @@
       "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews | RNZ",
       "description": "... heatwave and human-caused climate change . The US weather agency warned of the possibility of &quot;life-threatening flooding&quot;, especially on roads as&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/world/2924765/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw1SvTUgvR48D0Aa1w5WkiDb",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -334,7 +366,7 @@
       "title": "Increased moisture recycling over the world&#39;s water towers during droughts - Nature",
       "description": "... climate change and remains largely unexplored. Here, we take an ... drought drought risk reduction. These water towers might benefit from&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s41467-026-78573-y&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw30KN0XFN1nazlTGGQoPdmt",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -342,7 +374,7 @@
       "title": "Die Atmosphäre nimmt immer mehr Wasser auf – doch Flüsse und Seen trocknen aus",
       "description": "Mehr dazu in unserem Artikel. Bild: © Günter Blöschl. Tags: Amazonas,Atmosphäre, Dürre ,El Niño,Erderwärmung,Flüsse, Klimawandel ,Smart Up News&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://smartup-news.de/wissen/die-atmosphaere-nimmt-mehr-wasser-auf-doch-weltweit-verlieren-fluesse-und-seen-dramatisch-an-wasser/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw2Ten_X6-lgFNm6NymGD-4K",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -350,7 +382,7 @@
       "title": "Experts available on El Niño, impacts of milder winter - Media Relations",
       "description": "Climate change education; Climate change and water resources; Drought ; Environmental change in alpine and arctic regions; Harmful algal blooms.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://mediarelations.uwo.ca/2026/11/30/el-nino-impacts-milder-winter-experts/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw0T4sbyb8w4RIFE1qXHEJkK",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -358,7 +390,7 @@
       "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews - France 24",
       "description": "... heatwave and human-caused climate change . The US weather agency warned of the possibility of &quot;life-threatening flooding,&quot; especially on roads as&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw1iKrtWib1atzSutX-47ffY",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -366,7 +398,7 @@
       "title": "How to save the Congo Basin&#39;s tropical forests from the wildfire fate of the Amazon",
       "description": "... drought years, which are becoming more common with climate change . The ... wildfire risks. Preparing for a riskier future. The consequences of&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw3rHfZ4U46J134NtsFREX6S",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -374,7 +406,7 @@
       "title": "Wildfire smoke, very hot days a deadly combination for kidney failure patients",
       "description": "With ongoing climate change , we are seeing more summer days where ... Same-day heat wave and wildfire smoke exposure is increasing worldwide.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://medicalxpress.com/news/2026-11-wildfire-hot-days-deadly-combination.html&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw2Xne-fS8mL-W1b8X66WYz6",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -382,7 +414,7 @@
       "title": "Summer drought and heat impacts on European harvests",
       "description": "The damage caused by the June heatwave is pan-European but also unevenly distributed, both across crops and countries. France: −5.8m t (≈ €1.47bn) -&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://eciu.net/analysis/reports/2026/eu-harvests-drought-crops&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw0oF04lyaQPM2W0HnJagu3N",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -390,7 +422,7 @@
       "title": "Impact of the 2026 summer drought and heatwaves on the European potato harvest",
       "description": "Informed debate on energy and climate change . Follow us: Sign up ... Government wildfire summit: comment and briefing &middot; Chocolate shutterstock&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://eciu.net/analysis/reports/2026/potato-harvest&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw0rXYG3nIfOH3ZkiAC6BItj",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -398,7 +430,7 @@
       "title": "Erst hatten sie 400 Tiere, jetzt keines mehr: Die Dürre in Dschibuti vernichtete ihr Leben",
       "description": "Erst hatten sie 400 Tiere, jetzt keines mehr: Die Dürre in Dschibuti vernichtete ihr Leben ... Klimawandel die Lebensform ihrer Eltern und Vorfahren&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mittelbayerische.de/nachrichten/bayern/erst-hatten-sie-400-tiere-jetzt-keins-mehr-die-duerre-in-dschibuti-vernichtete-ihr-leben-22533557&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw0bJxjkQYYwMBnWEXlvWRGf",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -406,7 +438,7 @@
       "title": "Wildfire smoke, very hot days a deadly combination for kidney failure patients - EurekAlert!",
       "description": "“There is a tendency to think about extreme heat and wildfire -related air pollution separately. With ongoing climate change , we are seeing more&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.eurekalert.org/news-releases/1153830&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw2Gu72Yi1BnV99OykOUqQ59",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -414,7 +446,7 @@
       "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
       "description": "Jennifer Mayville, “What Canada&#39;s Wildfire Media Coverage Is Missing: Climate Change ... Heatwave and Wildfire Climate Disinformation in 2026&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw09W6_ateFNrhYf-ekQNnTk",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -422,7 +454,7 @@
       "title": "Lisa Tennant appointed as Environment Agency Chair - GOV.UK",
       "description": "I am delighted to be joining the Environment Agency as Chair at such an important time. With climate change bringing more flooding and drought , and&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/news/lisa-tennant-appointed-as-environment-agency-chair&ct=ga&cd=CAIyGzdhZDhhYTdjMTBlZmJkMzc6ZGU6ZGU6REU6TA&usg=AOvVaw18cu0PZEynEASoycvw6x0J",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -430,7 +462,7 @@
       "title": "Fox Cities tornado survivors have until Dec. 7 to apply for FEMA aid - Spectrum News",
       "description": "Climate Change . Politics. Election Results &middot; Political News &middot; Washington D.C. ... People work to cleanup debris after a tornado struck, Monday, July 27,&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://spectrumnews1.com/wi/milwaukee/news/2026/12/01/ef3-tornado-fema-recovery-wisconsin&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw1cQDfyyMeMG_LSrrOUvJlR",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -438,7 +470,7 @@
       "title": "Extreme weather making young people more anxious, less motivated to attend school | RNZ",
       "description": "Tokumaru Bay, like many other East Coast communities, was cut off from the rest of the region for days. Wharehinga said since the cyclone , she worried&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/health/2920215/extreme-weather-making-young-people-more-anxious-less-motivated-to-attend-school&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw3N2RfeeclXAm3Yp4-N5utk",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -446,7 +478,7 @@
       "title": "Jamaica strengthens capacity to monitor severe weather systems | News",
       "description": "... Climate Change , addresses the official commissioning of a ... hurricane season, which included the devastating passage of Hurricane Melissa.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://jamaica-gleaner.com/article/news/20261201/jamaica-strengthens-capacity-monitor-severe-weather-systems&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0-nuHeZUY6hdZl6GlR7LvG",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -454,7 +486,7 @@
       "title": "Jamaica turns climate lessons into long-term climate action | UNFCCC",
       "description": "UN Climate Change News, 7 July 2026 – When Hurricane Melissa hit Jamaica in October 2025, the damage was staggering. The storm caused an estimated&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://unfccc.int/ar/node/659667&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0zoj5OBxWlhMnvo7nDIymH",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -462,7 +494,7 @@
       "title": "El Niño &#39;washed out&#39; hurricane season this year. Here&#39;s what that meant for NC",
       "description": "The 2026 Atlantic hurricane season ended as the least active in over a decade, with just 10 named storms and one major hurricane .",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsobserver.com/news/weather-news/article318318384.html&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw2PqjtZhtbQExJVuhiItJO8",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -470,7 +502,7 @@
       "title": "SBA Guam Disaster Loan Relief for Typhoon Sinlaku - CASRAI",
       "description": "The SBA issued an administrative disaster declaration for Guam after Super Typhoon ... Nature Climate Change Study Finds Clean Energy Acceleration&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/news/sba-administrative-disaster-declaration-guam-super-typhoon-sinlaku-eidl-relief-2026-23781&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw2XAysowVoGc1Zl_2K_Boh_",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -478,7 +510,7 @@
       "title": "Debunking the myth that New Zealand is the world&#39;s second most disaster-prone country",
       "description": "... climate change at the University of Auckland, tells The Post. ... cyclone -prone countries like Mexico where exposure to extreme storms is frequent.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thepost.co.nz/business/361122723/debunking-myth-new-zealand-worlds-second-most-disaster-prone-country&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw2t6lfQv3ED02gMs8xBzukc",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -486,7 +518,7 @@
       "title": "Southern California Braces for Super El Niño&#39;s Most Dangerous Storm Yet - Gizmodo",
       "description": "Forecasters expect heavy rain from the outer bands of a Pacific cyclone to reach the coast of Southern California by late Monday or Tuesday morning.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://gizmodo.com/southern-california-braces-for-super-el-ninos-most-dangerous-storm-yet-2000846949&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0j38WXMrCPn8KEUQxqdvoM",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -494,7 +526,7 @@
       "title": "Åmut Walk continues on Tinian | Marianas Press",
       "description": "On Monday, November 30, 2026, the Micronesia Climate Change Alliance (MCCA) presented its Åmut Walk Series on Tinian at Tachonga Beach,&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://marianaspress.com/news/article/amut-walk-continues-on-tinian&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0lO0qn2_SAZCRhbiRBGgZh",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -502,7 +534,7 @@
       "title": "Earth just shattered a worrying temperature record—mere days after setting it",
       "description": "... Climate Change Service (C3S). Last Friday, the day after Thanksgiving, global temperatures hit 2.29 degrees C above the preindustrial baseline&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw12wAs4irCa5gWqXb2ERJBG",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -510,7 +542,7 @@
       "title": "Klimawandel : Fakten, Mythen und wissenschaftliche Befunde - Overton Magazin",
       "description": "... climate change to flood intensity for effective risk management. Using ... Orkan „Kyrill“ 2007 war der letzte, der Schaden am Gewächshaus&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://overton-magazin.de/hintergrund/wissenschaft/klimawandel-fakten-mythen-extremwetter-kipppunkte/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw2emX2FH7Pawe6qRqtMUCy5",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -518,7 +550,7 @@
       "title": "El Niño reshapes hurricane season: Active Pacific, quiet Atlantic - The Boston Globe",
       "description": "Hawaii also spent 228 hours under a tropical cyclone watch or warning, the most since records began in 1985. Waves roll into the beach at Poipu,&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bostonglobe.com/2026/11/30/metro/atlantic-pacific-hurricane-season-2026/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0mAFwk_7pKK1mGZesEgRsO",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -526,7 +558,7 @@
       "title": "Improving the View Inside the Storm - AMS Headlines",
       "description": "Later, a tornado outbreak near his home in San Antonio, associated with the remnants of Hurricane Gilbert, further fueled his interest. Watching&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://headlines.ametsoc.org/2026/11/30/improving-the-view-inside-the-storm/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw1bbKJiWvRFJiES2i22Eza0",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -534,7 +566,7 @@
       "title": "A super El Niño brought a super-quiet Atlantic hurricane season - Yale Climate Connections",
       "description": "2026 Atlantic hurricane season track map. Figure 1. Observed tropical cyclone tracks for the 2026 Atlantic hurricane season. ... Tropical Storm &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://yaleclimateconnections.org/2026/11/a-super-el-nino-brought-a-super-quiet-atlantic-hurricane-season/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw28_gnhLjzbAH32rGP9p-8b",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -542,7 +574,7 @@
       "title": "Hushed Atlantic hurricane season ends with a whisper. What about next year?",
       "description": "Hurricane Isaias made landfall as the season&#39;s first Atlantic hurricane with category two winds. ... Alex Harris is the lead climate change reporter for&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.miamiherald.com/news/weather/hurricane/article318203749.html&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0BUa13oghqTjftnD1sgRl6",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -550,7 +582,7 @@
       "title": "An oddball hurricane season is over. Forecasters fear a violent 2027 - Central Oregon Daily",
       "description": "... cyclone watch or warning this season – the ... One remaining question in the Atlantic hurricane season epitaph will be whether Tropical Storm &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.centraloregondaily.com/news/nation-world/an-oddball-hurricane-season-is-over-forecasters-fear-a-violent-2027/article_508df8bf-5b45-5402-9384-dcf014f1ddc5.html&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw1FydKX43Vfh_iYS5-_-Z9d",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -558,7 +590,7 @@
       "title": "El Niño Turns Cities to Fast-payout Insurance - Impakter",
       "description": "... climate change every year, Bangladesh will receive $60 million in support from COP31. ... hurricane wind speed. A risk manager for Anaheim&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://impakter.com/el-nino-turns-cities-to-fast-payout-insurance/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0V0X7EfJFbeRBciU1AK7F1",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -566,7 +598,7 @@
       "title": "A slow Atlantic hurricane season draws to a close. Expect wet weather in SC in coming months.",
       "description": "While South Carolina was spared from any hurricane impacts in 2026, forecasters are calling for wet conditions this winter ... Climate change likely has&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.postandcourier.com/rising-waters/south-carolina-atlantic-hurricane-season-flooding/article_7fe3e548-88b1-450c-9390-1732dadf1994.html&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw1gQm7YylSDXxq8OdgwXAey",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -574,7 +606,7 @@
       "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
       "description": "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities. ... hurricane , which reached major&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw2zeYNlSkCmPGmto-DzdMdq",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "1. Extreme Wetterereignisse & Naturkatastrophen",
@@ -582,7 +614,7 @@
       "title": "Damaging rains in Florida cap one of the quietest hurricane seasons on record | WUSF",
       "description": "During an El Niño, the world warms, pushing temperatures already rising because of climate change even higher. ... hurricane , which reached major&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wusf.org/environment/2026-11-30/damaging-rains-florida-cap-one-quietest-hurricane-seasons-on-record&ct=ga&cd=CAIyG2NmMDI3NGY0ZDkzYjk4YWM6ZGU6ZGU6REU6TA&usg=AOvVaw0BLPV9Nw-xd8GkYfqrzyam",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -590,7 +622,7 @@
       "title": "A Bibliometric Analysis of Climate Change Adaptation and Psychological Well-Being - MDPI",
       "description": "Climate anxiety , as delineated by Clayton [5], is characterised as a ... dren&#39;s growing awareness of climate change has been linked to negative emotions&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mdpi.com/2673-7086/6/4/130/pdf&ct=ga&cd=CAIyGzhjZTI0ZGYwNDYyYWQ3Y2Y6ZGU6ZGU6REU6TA&usg=AOvVaw2qOUVwAU3DN4MGDoTocHcc",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -598,7 +630,7 @@
       "title": "Kushtia to host climate justice runs in January to support planting",
       "description": "Climate Change &middot; Drought-affected land in Rajshahi rises ninefold over ... From climate displacement to fire devastation: Sattala&#39;s cycle of loss.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theclimatewatch.com/kushtia-to-host-climate-justice-runs-in-january-to-support-planting/&ct=ga&cd=CAIyGzhjZTI0ZGYwNDYyYWQ3Y2Y6ZGU6ZGU6REU6TA&usg=AOvVaw15nkbUyxwa6A5cuq3H-cpY",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -606,7 +638,7 @@
       "title": "Syria seeks climate-resilient farming to strengthen food security",
       "description": "... climate change and develop sustainable approaches to managing water and land resources. ... From climate displacement to fire devastation&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theclimatewatch.com/syria-seeks-climate-resilient-farming-to-strengthen-food-security/&ct=ga&cd=CAIyGzhjZTI0ZGYwNDYyYWQ3Y2Y6ZGU6ZGU6REU6TA&usg=AOvVaw3GKUNR1GY9ScQDfLe_ic8d",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -614,7 +646,7 @@
       "title": "Drought-affected land in Rajshahi rises ninefold over 35 years - The Climate Watch",
       "description": "Climate Change &middot; From climate displacement to fire devastation: Sattala&#39;s cycle of loss. November 30, 2026. Repeated fires leave residents of&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theclimatewatch.com/drought-affected-land-in-rajshahi-rises-ninefold-over-35-years/&ct=ga&cd=CAIyGzhjZTI0ZGYwNDYyYWQ3Y2Y6ZGU6ZGU6REU6TA&usg=AOvVaw1AF8s2ZIE3v3aMKPO7MIEt",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -622,7 +654,7 @@
       "title": "&quot;A World Shaken by Climate Change &quot; (2025) @ The 21st Refugee Film Festival - note",
       "description": "... climate change .Due to cyclones, sea-level rise. ... Documentary Film on Climate Refugees : &quot;A World Shaken by Climate Change &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://note.com/chekosan/n/n5fc09161f8cf%3Fhl%3Den&ct=ga&cd=CAIyGzhjZTI0ZGYwNDYyYWQ3Y2Y6ZGU6ZGU6REU6TA&usg=AOvVaw3g0NCP6FIV2ryTaRhBA-dF",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -630,7 +662,7 @@
       "title": "Naturkatastrophe - Erdbeben der Stärke 6,8 erschüttert Südmexiko - Panorama - SZ.de",
       "description": "Naturkatastrophe ... Vier Menschen seien in der Stadt Tuxtla Gutiérrez im Bundesstaat Chiapas verletzt und vor Ort behandelt worden, Todesopfer und&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sueddeutsche.de/panorama/naturkatastrophe-erdbeben-der-staerke-6-8-erschuettert-suedmexiko-dpa.urn-newsml-dpa-com-20090101-261130-930-74436&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw1bhWqQu9qT6MwBDZoAjDf4",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -638,7 +670,7 @@
       "title": "Schauinslandbahn: Bergwacht übt Evakuierung aus 67 Metern Höhe - SWR Aktuell",
       "description": "Rund 50 Einsatzkräfte haben am Samstag im Schwarzwald den Ernstfall geübt und 33 freiwillige Fahrgäste aus der Schauinslandbahn abgeseilt.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/bergwacht-uebt-rettung-aus-schauinslandbahn-gondel-100.html&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw2VFG8TjSg4F3zi53hLl00l",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -646,7 +678,7 @@
       "title": "Wars and climate crisis fuel support for disruptive politics - DW.com",
       "description": "Wars and climate crisis fuel support for disruptive politics ... We live in an era of overlapping crises, from wars and inflation to climate change and&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/wars-and-climate-crisis-fuel-support-for-disruptive-politics/a-80076740&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw2TF8xa0mcH61DJUQyPybCe",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -654,31 +686,7 @@
       "title": "Naturkatastrophe : Erdbeben der Stärke 6,8 erschüttert Südmexiko | STERN.de",
       "description": "Naturkatastrophe : Erdbeben der Stärke 6,8 erschüttert Südmexiko ... Beben der Stärke 7,0 Tote und Verletzte bei schwerem Erdbeben in China.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.stern.de/panorama/naturkatastrophe--erdbeben-der-staerke-6-8-erschuettert-suedmexiko-38631214.html&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw2HwSKEhnbpDj30XvxPofUj",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "2. Opfer, Schäden & Humanitäre Folgen",
-      "feed": "2.2 Verluste, Opfer & Evakuierungen (DE/EN)",
-      "title": "Ebola deaths in DR Congo surpass 6,000 since country&#39;s worst outbreak declared six months ago",
-      "description": "Two experimental vaccines are due to start testing on Monday in the outbreak&#39;s epicentre in eastern DRC, the World Health Organisation (WHO) said. The&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thejournal.ie/ebola-deaths-in-dr-congo-top-6000-since-worst-outbreak-declared-6-months-ago-7242716-Nov2026/&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw2f-nNloUunSIJe1j-eLNmK",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "2. Opfer, Schäden & Humanitäre Folgen",
-      "feed": "2.2 Verluste, Opfer & Evakuierungen (DE/EN)",
-      "title": "Magnitude 7.5 quake near Alaska&#39;s Aleutian Islands triggers tsunami warning",
-      "description": "Train coach set on fire in Jamalpur, petrol bombs hurled at Jashore power station. No casualties reported in separate incidents; train services and&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/news/environment/natural-disaster/news/magnitude-75-quake-near-alaskas-aleutian-islands-triggers-tsunami-warning-4336546&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw3G0qp4RqNPtxUtMyv7-xaY",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "2. Opfer, Schäden & Humanitäre Folgen",
-      "feed": "2.2 Verluste, Opfer & Evakuierungen (DE/EN)",
-      "title": "Morning tremor of 5.5 magnitude shakes Ladakh areas - The Avenue Mail",
-      "description": "Police officials confirmed that authorities received no reports of structural damage or casualties . ... Natural Disaster &middot; NCS &middot; Northern India&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://avenuemail.in/ladakh-earthquake-5-5-magnitude-turtuk-siachen-tremors/&ct=ga&cd=CAIyG2UyYjRjNTU0ZTgwNmVmNzE6ZGU6ZW46REU6TA&usg=AOvVaw239Fc0IZ0O0x0lIEp0XXH_",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -686,7 +694,7 @@
       "title": "Klimaschäden in Deutschland: Wer die Milliardenlasten trägt - Dosya Haber",
       "description": "Klimaschäden in Deutschland: Wer die Milliardenlasten trägt. Extremwetter kostete Deutschland seit 2000 mindestens 145 Milliarden Euro. Justiz- und&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://dosyahaber.com/post/klimaschaeden-in-deutschland-wer-die-milliardenlasten-traegt-17537384587528&ct=ga&cd=CAIyGzZhOTMyNTBkYzkzNTNhY2Q6ZGU6ZGU6REU6TA&usg=AOvVaw1i-z6c1ZLGUmKQ2mzHnktE",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -694,7 +702,7 @@
       "title": "Klimaschäden in Deutschland: Wer zahlt die Rechnung? - Cleanthinking",
       "description": "... Loss and Damage , der Fonds für Klimaschäden ). Versicherer, Staat ... 2024 waren es 2,6 Milliarden Euro, 2025 nur rund 400 Millionen . Allein&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cleanthinking.de/klimaschaeden-deutschland-wer-zahlt/&ct=ga&cd=CAIyGzZhOTMyNTBkYzkzNTNhY2Q6ZGU6ZGU6REU6TA&usg=AOvVaw133BTqffM3VmJNU537LT5n",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "2. Opfer, Schäden & Humanitäre Folgen",
@@ -702,7 +710,7 @@
       "title": "India was hit by extreme climate on 92% of days in 2026, new report reveals",
       "description": "India experienced extreme weather on 92% of days between January and ... The events claimed 3,220 lives, affected 4.25 million hectares of&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.indiatoday.in/science/story/india-report-2026-heatwaves-floods-climate-change-disasters-winter-monsoon-3048282-2026-11-30&ct=ga&cd=CAIyGzZhOTMyNTBkYzkzNTNhY2Q6ZGU6ZGU6REU6TA&usg=AOvVaw1j8xPuUbRJd7fyo-dMnenK",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -710,7 +718,7 @@
       "title": "UN report shows historic low in progress on human development - Reuters",
       "description": "De Croo told reporters that the slowdown in development comes at a time when climate change ... Investing in nature ​and integrating nature into&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw24BkHnHrSBT41D1OZRx5Fm",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -718,7 +726,7 @@
       "title": "Solar Geoengineering for Short-Lived Gas Warming - CASRAI",
       "description": "Research in Nature Climate Change evaluates using stratospheric aerosol injection to offset warming from methane rather than carbon dioxide.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/news/nature-climate-solar-geoengineering-offset-short-lived-greenhouse-gases-governance-2026&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw2DqKMVlaPEmsezBIsB01Yu",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -726,7 +734,7 @@
       "title": "Environment Minister dismisses suggestions she is &#39;torn&#39; by government&#39;s approach to climate",
       "description": "Minister of Environment, Climate Change and Nature Julie Dabrusin ... global warming . Impasses over explicitly including fossil fuels and&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theglobeandmail.com/politics/article-environment-minister-dismisses-torn-government-climate-policies/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw02EVsZeH343MuKQfI4L5Xl",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -734,7 +742,7 @@
       "title": "Earth just shattered a worrying temperature record—mere days after setting it",
       "description": "Lightning strikes could more than double by 2100 thanks to climate change ... A new study has upended the classic story of how language is&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw12wAs4irCa5gWqXb2ERJBG",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -742,7 +750,7 @@
       "title": "Heatwaves Linked to More Falls, New Study Finds | Mirage News",
       "description": "&quot; Climate change is one of the most pressing public health threats Australia is facing. &quot;This study reveals just one of the challenges - extreme heat&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.miragenews.com/heatwaves-linked-to-more-falls-new-study-finds-1786034/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw11kWPGOSaGDcrMdGzUj6T1",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -750,7 +758,7 @@
       "title": "Drought Contributes to Smaller Chesapeake Bay Dead Zone",
       "description": "All Nature ... Virginia leaders must seek new solutions and invest in efforts that address climate change while cutting pollution from major sources&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbf.org/news/drought-contributes-to-smaller-chesapeake-bay-dead-zone/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw0i_lCBnvqsQXdcPng8Q1um",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -758,7 +766,7 @@
       "title": "The Biodiversity Crisis: How Climate Change is Reshaping Nature - UCL Science Magazine",
       "description": "Climate change&#39;s warming temperatures don&#39;t just affect how pleasant the weather feels; they also shift nature&#39;s calendar, affecting ecological&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.uclsciencemagazine.com/the-biodiversity-crisis-how-climate-change-is-reshaping-nature/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw2PtvHoTGkI7Cnbn_GE_Tw8",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -766,7 +774,7 @@
       "title": "COP31&#39;s Failure Was a Predictable Fiasco for Climate Action - Jacobin",
       "description": "They are now greenwashing this securitization of climate change policy, even though military industries are especially carbon-intensive. ... nature .",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://jacobin.com/2026/11/cop31-climate-change-global-south&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw3QylFyTu-d0SuRz2e2gGf2",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -774,7 +782,7 @@
       "title": "Environment minister outlines &#39;building blocks&#39; of climate plan | CBC News",
       "description": "A woman sits in a arm chair holding a mic. Minister of Environment, Climate Change and Nature Julie Dabrusin outlined the &#39;building blocks&#39; of the&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbc.ca/news/politics/carney-government-climate-plan-9.7442324&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw1ouLNg1M3ew0x7zmAf4tnt",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -782,7 +790,7 @@
       "title": "Clean Energy Acceleration Needed for CO2 Peak - CASRAI",
       "description": "A Nature Climate Change study reveals clean energy offset 64-79% of recent demand emissions, but deployment must accelerate to reach a peak by&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/news/nature-climate-further-acceleration-clean-energy-global-co2-emissions-peak-decline-2026&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw3k22Q77GQu7PLKN1HANHL4",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -790,7 +798,7 @@
       "title": "The opportunity–readiness paradox constrains timber-based climate solutions - Nature",
       "description": "... climate change . Inability to resolve these structural asymmetries can potentially result in lost opportunities for carbon mitigation through&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s44284-026-00542-9&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw3KLlNcPyXQejEWlo8-6yrR",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -798,7 +806,7 @@
       "title": "Volkshochschule: Klimawandel : Von den Alpen in die Antarktis à Zofingen | Nature &amp; environnement",
       "description": "Volkshochschule: Klimawandel : Von den Alpen in die Antarktis, Science &amp; technique / Nature . Volkshochschule: Klimawandel : Von den Alpen in die&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://eventfrog.ch/fr/p/science-technique/nature-environnement/volkshochschule-klimawandel-von-den-alpen-in-die-antarktis-zofingen-7519789833356587490.html&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw0WINrmfhTPkk65uf5dooQk",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -806,7 +814,7 @@
       "title": "Resilient by Nature | The Nature Conservancy",
       "description": "... climate change impacts. Municipalities build an action plan to tackle ... Global sites represent either regional branches of The Nature Conservancy or&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nature.org/en-us/about-us/where-we-work/priority-landscapes/priority-landscape-stories/resilient-communities-nature/&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw1CoUaz-6eZUFeR81j553Pq",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -814,7 +822,7 @@
       "title": "The climate crisis raises risks to worker health and safety - CUPE",
       "description": "Climate change is increasing the frequency and severity of extreme ... They should also reflect the changing nature of our working conditions and&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://cupe.ca/counterpoint/climate-crisis-raises-risks-worker-health-and-safety&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw2QeoIHa9EHsDA9yNHkdZ8A",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -822,7 +830,7 @@
       "title": "Nature Climate Change Study Evaluates Stratospheric Aerosol Injection to Offset Methane Warming",
       "description": "A Nature Climate Change study finds stratospheric aerosol injection could offset methane warming at lower cost, while raising regional governance&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/news/nature-climate-stratospheric-aerosol-injection-masking-methane-driven-warming-risks-2026&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw33rUCxCzteA285Mbgg5kFw",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -830,7 +838,7 @@
       "title": "Solar geoengineering to offset short-lived greenhouse gases - Nature Climate Change | David Keith",
       "description": "Pietro Andreoni and I have a paper out in Nature Climate Change today, &quot;Solar geoengineering to offset short-lived greenhouse gases&quot;&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/david-keith-9911a6b0_solar-geoengineering-to-offset-short-lived-activity-7533215602438651904-74mw&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw3pW0HOMCnMhg8L0Ne0R9Gb",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -838,7 +846,7 @@
       "title": "Lead with Nature : Reflections on Biodiversity COP17 and Climate COP31 | Audubon",
       "description": "... Climate Change COP31, bringing 120 years of science, conservation, and policy experience. Audubon&#39;s delegations demonstrated how putting nature at&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.audubon.org/news/lead-nature-reflections-biodiversity-cop17-and-climate-cop31&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw04FPsE6VXfNd_Qo835xZ6l",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -846,7 +854,7 @@
       "title": "Our research reveals some corals are rapidly adapting to warming oceans – but others aren&#39;t",
       "description": "Reefs house an astonishing array of marine species and attract scores of nature -loving tourists each year. ... Our new study took a closer look&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theconversation.com/our-research-reveals-some-corals-are-rapidly-adapting-to-warming-oceans-but-others-arent-297138&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw35XaPDFX3W1SP7zyOhTGXz",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -854,7 +862,7 @@
       "title": "Unpacking Social Cost of Carbon in Climate Rules - CASRAI",
       "description": "A Nature Climate Change study examines how empirical damage functions, discount rates, and equity weighting reshape regulatory social cost of&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/news/nature-climate-unpacking-social-cost-of-carbon-regulatory-climate-damage-valuation-2026&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw3GgA7L6kebFJSHGTS_YTPp",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -862,7 +870,15 @@
       "title": "Brazil has lost up to 75 days of rainy season in three decades, study shows - YouTube",
       "description": "... new study by the World Resources Institute (WRI). This impact of climate change , coupled with episodes of extreme heat, directly threatens the&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/dJYmwDW7n8k&ct=ga&cd=CAIyG2IwZDRiYTY5YjljMzgyODc6ZGU6ZGU6REU6TA&usg=AOvVaw16zvsVQcLM3m_H3KnbB8vA",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "3. Klimawissenschaft & Messwerte",
+      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
+      "title": "Climate change is almost certainly adding extra fuel to tomorrow&#39;s storm : r/LosAngeles",
+      "description": "Super El Niño Relation to Warming Climate . Garthwaite, J. (2026, October 22). The science behind the &#39;super&#39; El Niño . &middot; Warmer Temperatures Influence&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/LosAngeles/comments/1y9t5dy/climate_change_is_almost_certainly_adding_extra/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw1tkRMq6yTFxIyv2p9MLuqf",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -870,7 +886,7 @@
       "title": "Summer Briefing: Understanding and Preparing for El Niño - Climate Council",
       "description": "The elevated threat of bushfires and heatwaves due to climate change are weighing on many of us – and this year, a strong El Niño has arrived on a&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.climatecouncil.org.au/resources/summer-briefing-understanding-and-preparing-for-el-nino/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw3Mr--qYy0-Gxw-1JFfbOiz",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -878,7 +894,7 @@
       "title": "Fluten in Peru und Ecuador: El Niño bricht über Südamerika herein | STERN.de",
       "description": "Klima &amp; Nachhaltigkeit &middot; Alle stern-Faktenchecks im Überblick &middot; Regionales ... El Niño : El Niño löst globale Extremwetter-Krise aus. El Niño El &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.stern.de/panorama/fluten-in-peru-und-ecuador--el-ni%25C3%25B1o-bricht-ueber-suedamerika-herein-38633092.html&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0pQPn1Yy2Kv0ICLLSe2t0A",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -886,7 +902,7 @@
       "title": "How does this year&#39;s El Niño stack up? | ABC NEWS - YouTube",
       "description": "How does this year&#39;s El Niño stack up? | ABC NEWS ... Summer 2026 Climate and Water long-range forecast, issued 26 November 2026.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D2cAg6XehDUI&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw07d3qfW9ZcG9jy31f6LJbs",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -894,7 +910,7 @@
       "title": "Explainer: Could El Niño make summer&#39;s insect invasion even worse than usual? | RNZ",
       "description": "A warmer climate , mild winters and the possible impacts of El Niño could all play a part in making flies, mosquitoes and bees more active in coming&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/environment/2923130/explainer-could-el-nino-make-summer-s-insect-invasion-even-worse-than-usual&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw26YTNN7cy2mMIsJ_YwF3Q5",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -902,7 +918,7 @@
       "title": "Experts available on El Niño , impacts of milder winter - Media Relations",
       "description": "November 30, 2026. El Niño weather pattern influences winter climate conditions and temperatures ... Climate change education; Climate change and&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://mediarelations.uwo.ca/2026/11/30/el-nino-impacts-milder-winter-experts/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0T4sbyb8w4RIFE1qXHEJkK",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -910,7 +926,7 @@
       "title": "&#39;We have one world&#39;: El Niño and the fight for climate action – interview with Professor ...",
       "description": "After the UK&#39;s hottest summer since at least 1884, and with a large El Niño building, the climate scientist Professor Corinne Le Quéré will give&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://humanists.uk/2026/11/30/we-have-one-world-el-nino-and-the-fight-for-climate-action-interview-with-professor-corinne-le-quere/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0Iti0RCJ_-E7NGxQWTBDor",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -918,7 +934,7 @@
       "title": "Burnt fields, no crops and hospitals without water: El Niño -fuelled drought grips Pacific islands",
       "description": "Burnt fields, no crops and hospitals without water: El Niño -fuelled drought grips Pacific islands ... climate crisis on some of the most vulnerable&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/01/el-nino-drought-grips-pacific-fiji-tonga-solomon-islands-extreme-weather&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw1s0vIDUs2m3lvF2pCWupCL",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -926,7 +942,15 @@
       "title": "The Super El Niño reminds us that migration rights must be a priority - Eco-Business",
       "description": "As a powerful El Niño intensifies climate displacement risks across South and West Asia, restrictive borders and inadequate legal protections are&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.eco-business.com/opinion/the-super-el-nino-reminds-us-that-migration-rights-must-be-a-priority/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0EeKZUhnHwpGRKahayFX4v",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "3. Klimawissenschaft & Messwerte",
+      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
+      "title": "El Niño &#39;washed out&#39; hurricane season this year. Here&#39;s what that meant for NC | Weather News",
+      "description": "Climate experts say a historically strong El Niño weather pattern was the main reason. “A lot of these long-track hurricanes that we normally see&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.arcamax.com/knowledge/weather/weathernews/s-4355123%3Fprint&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw1oPPlnb1FYyOPUR9laSvPo",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -934,7 +958,7 @@
       "title": "Hurricane season: insurers get off lightly - finews.com",
       "description": "El Niño slows hurricanes. A key reason for the comparatively low losses is this year&#39;s particularly pronounced climate phenomenon El Niño . The&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.finews.com/news/english-news/74730-international-insurance-industry-damage-hurricanes-typhoons-2026-significantly-lower-worlds-largest-reinsurer-munich-re-climate-phenomenon-el-nino-luck&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0R16MEnurFAsZqsgB6Idk0",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -942,7 +966,15 @@
       "title": "Has the worst of El Niño yet to come? Patricio Valderrama answers - YouTube",
       "description": "... el Niño Costero de 2017 y explicó por qué un escenario similar podría ... Climate #ClimateChange #Peru #Rain #HeatWave #ElNinoPhenomenon2026&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DqFArUnDjIPk&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw2iN0w6y40lFDVXVOK44J-M",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "3. Klimawissenschaft & Messwerte",
+      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
+      "title": "“The 1.5°C threshold isn&#39;t a magical temperature at which everything suddenly changes. It is ...",
+      "description": "... climate tipping points and destabilizing interconnected Earth systems. ... We have a Pacific El Niño coupled with Atlantic La Niña conditions. To&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/968580683281312/posts/3924694581003226/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw3pKsoNqv1R30w3I1L9HrmL",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -950,7 +982,7 @@
       "title": "Has El Niño peaked or are we still in for an extreme summer? - 1News",
       "description": "The naturally occurring climate pattern is characterised by unusually warm ocean temperatures in the tropical Pacific. In New Zealand, El Niño &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.1news.co.nz/2026/12/01/has-el-nino-peaked-or-are-we-still-in-for-an-extreme-summer/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw1ue2JaQTm0_z_DFl5xpfGm",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -958,7 +990,7 @@
       "title": "Millions face &#39;life-threatening&#39; flood forecast across Los Angeles, Southern California from El ...",
       "description": "... climate — and a few nuts — can help predict an ... New data shows this year&#39;s El Niño has strengthened enough to be called a super El Niño .",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/11/30/weather/video/life-threatening-flood-forecast-across-los-angeles-california-weather-vrtc&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw3jT2eyjOSEpTGckALnq46-",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -966,7 +998,7 @@
       "title": "El Niño Could Push 1.2 Million into Food Crisis in Mozambique, UN Warns",
       "description": "The United Nations Food and Agriculture Organisation (FAO) and the World Food Programme (WFP) have warned that a very strong El Niño climate &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://360mozambique.com/development/el-nino-could-push-1-2-million-into-food-crisis-in-mozambique-un-warns/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw3-IKGAGQ2hdggbiL4Dg-6j",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -974,7 +1006,7 @@
       "title": "How a powerful El Niño could affect weather in Minnesota and around the world",
       "description": "This winter&#39;s El Niño climate pattern is expected to lead to warmer ... climate trends and extreme weather. Pam Knox is a climatologist&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mprnews.org/episode/2026/11/30/el-nino-effect-on-weather-in-minnesota-around-the-world&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw2y47hWHFiwY4atX-IBRr4G",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -982,7 +1014,7 @@
       "title": "El Niño could bring more storms to Santa Cruz County. Here&#39;s what officials are worried about",
       "description": "... El Niño &middot; Latest News &middot; California manure lagoons could be &#39;ticking time bombs&#39; in the forecast monster El Niño . by Steven Rodas / Inside Climate News&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://lookout.co/el-nino-could-bring-more-storms-to-santa-cruz-county-heres-what-officials-are-worried-about/story&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw1WZ1BZc0I-OhIsV2xziP-u",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -990,7 +1022,7 @@
       "title": "Summer outlook: El Niño shaping our summer but &#39;expect the unexpected&#39;",
       "description": "Summer outlook: El Niño shaping our summer but &#39;expect the unexpected&#39;. The Earth Sciences New Zealand Seasonal Climate Outlook points to a summer&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.earthsciences.nz/news/summer-outlook-el-nino-shaping-our-summer-but-expect-the-unexpected&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw2Hcpcz6bYCWE5SxZ4TlN17",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "3. Klimawissenschaft & Messwerte",
@@ -998,31 +1030,7 @@
       "title": "Deutsche Umwelthilfe kritisiert absurden Etikettenschwindel mit VEEF-Fahrzeugkategorie",
       "description": "... Treibhausgase als fossil betankte Verbrenner – sollen künftig aber trotzdem als vollständig emissionsfrei gelten. Ein VEEF-Fahrzeug mit biogenem&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.duh.de/presse/pressemitteilungen/pressemitteilung/eu-will-klimaschaedliche-verbrennerautos-als-emissionsfrei-einstufen-deutsche-umwelthilfe-kritisiert/&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw3EClBrVzTHMNX2OyHa2LC1",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "3. Klimawissenschaft & Messwerte",
-      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
-      "title": "El Niño &#39;washed out&#39; hurricane season this year. Here&#39;s what that meant for NC",
-      "description": "Climate experts say a historically strong El Niño weather pattern was the main reason. “A lot of these long-track hurricanes that we normally see&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsobserver.com/news/weather-news/article318318384.html&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw2PqjtZhtbQExJVuhiItJO8",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "3. Klimawissenschaft & Messwerte",
-      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
-      "title": "Southern California Braces for Super El Niño&#39;s Most Dangerous Storm Yet - Gizmodo",
-      "description": "Waterlogged Pacific weather systems are a symptom of the super El Niño and human-driven climate change. Pacific sea surface temperatures are&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://gizmodo.com/southern-california-braces-for-super-el-ninos-most-dangerous-storm-yet-2000846949&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw0j38WXMrCPn8KEUQxqdvoM",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
-    },
-    {
-      "category": "3. Klimawissenschaft & Messwerte",
-      "feed": "3.2 Kipppunkte & Physikalische Metriken (DE/EN)",
-      "title": "14 more California coastline homes are lost to El Niño -fueled erosion - Los Angeles Times",
-      "description": "The city is working to repair storm damage, including a collapsed pier and flooded homes, as historic El Niño waves batter California&#39;s coast.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.latimes.com/california/story/2026-11-30/14-more-california-coastline-homes-are-lost-to-el-nino-fueled-erosion&ct=ga&cd=CAIyGzQzMmE0ZGI2N2RlMjBjNzg6ZGU6ZGU6REU6TA&usg=AOvVaw36OSRnXCxG0M-gw5Pr3SZR",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1030,7 +1038,7 @@
       "title": "Providing Early Warning For Marine Heatwaves | Mirage News",
       "description": "A marine heatwave is a period of unusually high ocean temperatures that ... Tags: Australia , research , Tasmania , environment , climate &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.miragenews.com/providing-early-warning-for-marine-heatwaves-1786069/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw3lyzfTWZNohw2_dLgNuEAf",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1038,7 +1046,7 @@
       "title": "Providing early warning for marine heatwaves | The Bureau of Meteorology",
       "description": "A marine heatwave is a period of unusually high ocean temperatures that ... Marine heatwaves are becoming more frequent and severe under climate &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bom.gov.au/news-and-media/providing-early-warning-for-marine-heatwaves&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw0ue4z3a5kvSon-JbZz9By8",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1046,7 +1054,7 @@
       "title": "Ecuador&#39;s shrimp sector targets 250 hectares of mangrove restoration by 2030",
       "description": "Can seagrass and mangrove restoration help mitigate ocean acidification and climate change? &middot; About The Advocate &middot; Sponsorship Opportunities &middot; Categories.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.globalseafood.org/advocate/ecuadors-shrimp-sector-targets-250-hectares-of-mangrove-restoration-by-2030/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw2hkZttop2ZpJdB5Y0vAL2h",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1054,7 +1062,7 @@
       "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews | RNZ",
       "description": "... marine heatwave and human-caused climate change. The US weather agency warned of the possibility of &quot;life-threatening flooding&quot;, especially on&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/world/2924765/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw1SvTUgvR48D0Aa1w5WkiDb",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1062,7 +1070,7 @@
       "title": "Los Angeles faces &#39;life-threatening&#39; flooding as potent storm brews - France 24",
       "description": "... marine heatwave and human-caused climate change. The US weather agency warned of the possibility of &quot;life-threatening flooding,&quot; especially on&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw1iKrtWib1atzSutX-47ffY",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1070,7 +1078,7 @@
       "title": "Preserving Indus Waters Treaty Vital For Climate Resilience And Water Security",
       "description": "Climate change has made the Indus Basin increasingly unpredictable through glacier melt , erratic rainfall, floods, and droughts, making strict&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://wenewsenglish.com/preserving-indus-waters-treaty-vital-for-climate-resilience-and-water-security/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw1k0ObiQrojU5dzzk6eSFno",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1078,7 +1086,7 @@
       "title": "UGC chairman stresses applied research to tap country&#39;s marine resources | News",
       "description": "... climate change, rising temperatures, ocean acidification and plastic pollution. He called for joint research initiatives and stronger&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bssnews.net/news/451980&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw2OpivGeRWcI8gPG27_DH5P",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1086,7 +1094,7 @@
       "title": "Glacier melt threatens water and energy security in Central Asia",
       "description": "Glacier melt threatens water and energy security in Central Asia. OMM ... Although the ADB expects climate -related risks to increase, it says&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://operativmm.az/en/post/glacier-melt-threatens-water-and-energy-security-in-central-asia/89519&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw2O8b9gs2Tk5Me0WZjLdeKb",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1094,7 +1102,7 @@
       "title": "Learn about marine biology and ocean conservation with my new online courses!",
       "description": "Topics covered will include plastic pollution, oil, spills, climate change, ocean acidification , decarbonization, and global plastic pollution&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.southernfriedscience.com/learn-about-marine-biology-and-ocean-conservation-with-my-new-online-courses/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw16lZQXqTFP2HXo0dhMXk_y",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1102,7 +1110,7 @@
       "title": "Glacier melt to heighten water shortages in Central Asia - UzDaily.uz",
       "description": "... glacier melt and increasing water risks ... The projection is included in the bank&#39;s climate risk and capacity assessment under its Glaciers to Farms (&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.uzdaily.uz/en/glacier-melt-to-heighten-water-shortages-in-central-asia/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw1PAYDB-gse_1qG_fYbjrD_",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1110,7 +1118,7 @@
       "title": "Record marine heatwave coverage arrives as ocean heat extremes move beyond historical ...",
       "description": "Record marine heatwave coverage arrives as ocean heat extremes move ... r/ climate - The historic U.S. heat wave is rattling climate scientists.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/climate/comments/1y8kbw1/record_marine_heatwave_coverage_arrives_as_ocean/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw1E7T0jPOalxUQJKhzuT5fT",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1118,7 +1126,7 @@
       "title": "Water, food, energy security cannot wait for climate deal | The Indian Express",
       "description": "... climate deal Soot from diesel exhaust, crop burning and South ... Black carbon drives roughly a third of Himalayan glacier melt . Unlike&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/opinion/columns/himalayan-glaciers-india-water-security-climate-change-10983915/&ct=ga&cd=CAIyGzg4NmEwZDU5MzQ3MTU3MmI6ZGU6ZGU6REU6TA&usg=AOvVaw2F8g2V5fgTwx6xywQMiBgz",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1126,7 +1134,7 @@
       "title": "Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands",
       "description": "... water scarcity . The PNG government along with the UN is scaling up drought assistance for at least 680,00 people. ______. In Solomon Islands&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/01/el-nino-drought-grips-pacific-fiji-tonga-solomon-islands-extreme-weather&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1s0vIDUs2m3lvF2pCWupCL",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1134,7 +1142,7 @@
       "title": "Water Security - Manila Standard",
       "description": "Pacific island nations declare El Niño drought crisis &middot; Shear line ... Water Security . DPWH. By DPWH. November 30, 2026, 8:32 PM. Share. Facebook.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://manilastandard.net/gallery/news-in-photos/314825032/water-security-3.html&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw0QyIyxiIz7cqX2QQozfTsu",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1142,7 +1150,7 @@
       "title": "Uzbekistan Seeks Foreign Investment as Water Crisis Deepens",
       "description": "... water scarcity is aggravated by climate change , declining glaciers, and population growth. Zhuraev noted that by 2050, flow could decline by up to&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://jamestown.substack.com/p/uzbekistan-seeks-foreign-investment&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw3nzoAR1MOkY2Daw-c8-ZUM",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1150,7 +1158,7 @@
       "title": "Tackling drought together in the Solomons | Army News",
       "description": "Tackling drought together in the Solomons. Exercises and training. By CAPT ... Participants worked through challenges including water security &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.defence.gov.au/army/activity/2026-12-01/tackling-drought-together-solomons&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw0139LEsK5h_LN22nr6khh8",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1158,7 +1166,7 @@
       "title": "When water crosses borders in Africa and ecosystems collapse - Counterview",
       "description": "... climate change . In July 2026, during the African Water Forum, 14 ... water security for people, food systems and ecosystems, besides stronger&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.counterview.net/2026/12/when-water-crosses-borders-in-africa.html&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw2dxBaT0dwDBIh-TUCViHtO",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1166,7 +1174,7 @@
       "title": "Increased moisture recycling over the world&#39;s water towers during droughts - Nature",
       "description": "... climate change and remains largely unexplored. Here, we take an ... drought drought risk reduction. These water towers might benefit from&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s41467-026-78573-y&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw30KN0XFN1nazlTGGQoPdmt",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1174,7 +1182,7 @@
       "title": "Rep. Pettersen introduces legislation to strengthen water security - Colorado Politics",
       "description": "Colorado drought numbers improve drastically at the cost of floods Nov 25 ... Rep. Pettersen introduces legislation to strengthen water security .",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.coloradopolitics.com/2026/11/30/rep-pettersen-introduces-legislation-to-strengthen-water-security/&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1Qm4o7LFJTMwISmyAFH4x9",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1182,7 +1190,7 @@
       "title": "Foxholes gas plan faces 76 outstanding questions ahead of planning decision",
       "description": "Half the questions concern the dominant issue of water, including ground and surface water, drainage and water security . ... climate change &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://drillordrop.com/2026/11/30/foxholes-gas-plan-faces-76-outstanding-questions-ahead-of-planning-decision/&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1MGpaL7kXx9cOOdUxpsAQE",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1190,7 +1198,7 @@
       "title": "UNU-INWEH Launches Free Online Courses on Behavioural Science for Water Security in ...",
       "description": "... water security challenges. ... climate change affects communities and livelihoods worldwide. Across Africa, one in three people experiences water &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://unu.edu/inweh/press-release/unu-inweh-launches-free-online-courses-behavioural-science-water-security&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1Xgmk6gTYWozfMLXKQ2YUE",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1198,7 +1206,7 @@
       "title": "Preserving Indus Waters Treaty Vital For Climate Resilience And Water Security",
       "description": "... water scarcity . Against this backdrop, the Indus Waters Treaty ... Climate change has made the Indus Basin increasingly unpredictable through&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://wenewsenglish.com/preserving-indus-waters-treaty-vital-for-climate-resilience-and-water-security/&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1k0ObiQrojU5dzzk6eSFno",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1206,7 +1214,7 @@
       "title": "Solutions and innovation in water for all people | UNESCO",
       "description": "Africa and SIDS remain particularly vulnerable to the impacts of climate change on the water cycle and particular attention is needed. The event&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.unesco.org/en/articles/solutions-and-innovation-water-all-people&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw3jiEF6Z4kSf5jg1vJYvseN",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1214,7 +1222,7 @@
       "title": "Latur Drought : 104-Year-Old Says Water Crisis Worse Than 1972 - The Open Press",
       "description": "Latur is no stranger to water scarcity . The city faced an acute ... Tags #Latur Drought #Maharashtra Drought #Maruti Dive Patil#Latur Water&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://theopenpress.in/article/latur-drought-worse-than-1972-water-scarcity-crops-jobs&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw3IYffmo1Ilc-WBbRcUNRZe",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     },
     {
       "category": "4. Wasser, Ozeane & Kryosphäre",
@@ -1222,7 +1230,31 @@
       "title": "Global Atmospheric Water Generator Market Report 2027-2035 - Supply Chain Digital",
       "description": "... Water Security , Commercial Demand, and APAC Growth. 7 Minutes. Share this press ... Demand for Reliable Drinking Water: Water scarcity , drought &nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://supplychaindigital.com/globenewswire/3412252&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw2keV9bfhfYyWjvSeWkibto",
-      "added_at": "2026-12-01T06:07:48.835461+00:00"
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "4. Wasser, Ozeane & Kryosphäre",
+      "feed": "4.2 Wasserressourcen & Konflikte (DE/EN)",
+      "title": "Bangladesh could lose 30% of farmland to climate threats | The Daily Star",
+      "description": "By then, floods, salinity, cyclones and drought ... However, a growing population, shrinking farmland, climate change , water scarcity and changing diets&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/business/economy/news/bangladesh-could-lose-30-farmland-climate-threats-4337146&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw0cx7BlqmDZdhGL8OqDePpc",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "4. Wasser, Ozeane & Kryosphäre",
+      "feed": "4.2 Wasserressourcen & Konflikte (DE/EN)",
+      "title": "Maharashtra Government Imposes Water Usage Restrictions Amid Drought - Lokshahi English News",
+      "description": "Maharashtra Govt : Considering the drought situation and the potential crisis of water scarcity in the state, Chief Minister Devendra Fadnavis&#39;s&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.lokshahi.com/maharashtra/maharashtra-government-imposes-water-usage-restrictions-amid-drought-12854620&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw2ErYYMJ4Jf_arDDMF2_2A9",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
+    },
+    {
+      "category": "4. Wasser, Ozeane & Kryosphäre",
+      "feed": "4.2 Wasserressourcen & Konflikte (DE/EN)",
+      "title": "Government bans drinking water use for construction, gardening and vehicle washing - Mid-Day",
+      "description": "Maharashtra drought : State imposes ban on non-essential use of drinking water. Amid worsening water scarcity , the Maharashtra government on Monday&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mid-day.com/text-shots/maharashtra-drought-government-bans-drinking-water-use-for-construction-gardening-and-vehicle-washing-23662058&ct=ga&cd=CAIyGzE3YzY2ZjhiMWQ4OTdkZDg6ZGU6ZGU6REU6TA&usg=AOvVaw1COySsrnNnAUoh6wF6x0K9",
+      "added_at": "2026-12-01T10:31:17.652660+00:00"
     }
   ],
   "source_limitation": "Ausgewertet wurden ausschließlich Titel, Kurzbeschreibungen und Metadaten aus data.json. Die verlinkten Artikel und Studien wurden nicht im Volltext geprüft. Quellenverweise werden zusätzlich anhand wörtlicher Textstellen geprüft."
